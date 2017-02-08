@@ -9,7 +9,7 @@ where N is the standard normal distribution with zero mean and covariance Q or R
 
 This class implements the Observer interface.
 
-## Methods:
+### Methods
 - initialize(KF,t0,x0,u0) - Initialize filter given initial time, state, and inputs
 - estimate(KF,t,u,z) - Update the state and outpute estimates given new input and output data.
 - getStateEstimate(KF) - Return a state estimate structure with mean and covariance.
