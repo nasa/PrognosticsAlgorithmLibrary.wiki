@@ -1,15 +1,12 @@
-% KalmanFilter   Class implementing Kalman filter algorithm.
-%
-% This class implements the Kalman filter algorithm. It maintains the
-% current state and output estimates, and updates these when new data is
-% provided. The system model is given in the form of the state space
-% matrices A, B, C, D, and process and sensor noise covariance matrices Q
-% and R:
-%   x(k+1) = A x(k) + B u(k) + N(0,Q)
-%     y(k) = C x(k) + D u(k) + N(0,R)
-% where N is the standard normal distribution with zero mean and covariance
-% Q or R.
-%
+Class implementing Kalman filter algorithm.
+
+This class implements the Kalman filter algorithm. It maintains the current state and output estimates, and updates these when new data is provided. The system model is given in the form of the state space matrices A, B, C, D, and process and sensor noise covariance matrices Q and R:
+```
+   x(k+1) = A x(k) + B u(k) + N(0,Q)
+     y(k) = C x(k) + D u(k) + N(0,R)
+```
+where N is the standard normal distribution with zero mean and covariance Q or R.
+
 This class implements the Observer interface.
 
 ## Methods:
