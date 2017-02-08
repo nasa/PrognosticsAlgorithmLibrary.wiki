@@ -14,7 +14,7 @@ Class implementing unscented Kalman filter.
  Matrices must be formed such that the row represents the variable and the
  column the sample.
 
-## Methods:
+### Methods
 -   initialize(UKF,t0,x0,u0) - Initialize filter given initial time, state,
    and inputs
 -   estimate(UKF,t,u,z) - Update the state and output estimates given new
@@ -22,4 +22,4 @@ Class implementing unscented Kalman filter.
 -   getStateEstimate(UKF) - Return a state estimate structure with mean and
    covariance. 
 
- See also [[Kalman Filter]], [[Extended Kalman Filter]], [[Particle Filter]].
+See also [[Kalman Filter]], [[Extended Kalman Filter]], [[Particle Filter]].
