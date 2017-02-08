@@ -22,4 +22,4 @@ Class implementing unscented Kalman filter.
 -   getStateEstimate(UKF) - Return a state estimate structure with mean and
    covariance. 
 
- See also [[Kalman Filter]], [[ExtendedKalmanFilter]], [[Particle Filter]].
+ See also [[Kalman Filter]], [[Extended Kalman Filter]], [[Particle Filter]].
