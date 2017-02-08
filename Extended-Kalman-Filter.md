@@ -20,4 +20,4 @@ Class implementing the extended Kalman filter algorithm.
 -   getStateEstimate(EKF) - Return a state estimate structure with mean and
    covariance.
 
- See also [[Kalman-Filter]], [[Unscented-Kalman-Filter]].
+ See also [[Kalman Filter]], [[Unscented-Kalman-Filter]].
