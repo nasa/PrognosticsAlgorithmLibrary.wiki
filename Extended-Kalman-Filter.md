@@ -12,7 +12,7 @@ Class implementing the extended Kalman filter algorithm.
  The state and output Jacobian matrices must also be provided. These are
  functions, both taking as input x and u.
 
-## Methods
+### Methods
 -   initialize(EKF,t0,x0,u0) - Initialize filter given initial time, state,
    and inputs
 -   estimate(EKF,t,u,z) - Update the state and output estimates given new
